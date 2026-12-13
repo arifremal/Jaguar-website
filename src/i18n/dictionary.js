@@ -194,6 +194,14 @@ export const dictionary = {
       f4: "Delivery across Western Australia and Queensland",
       f5: "English, Arabic and Bahasa Indonesia",
       f6: "Content owned and edited by the Perth team",
+      peopleLabel: "Our people",
+      teamHeading: "Meet Our Saudi Arabia Team",
+      teamBody:
+        "Our dedicated team in Saudi Arabia brings together local expertise, industry knowledge and a shared commitment to building strong relationships and delivering excellence.",
+      teamPrev: "Previous photograph",
+      teamNext: "Next photograph",
+      teamViewFull: "View photograph full screen",
+      teamClose: "Close full screen view",
     },
     leadership: {
       quoteLabel: "From the Managing Director",
@@ -392,6 +400,14 @@ export const dictionary = {
       f4: "تنفيذ في أستراليا الغربية وكوينزلاند",
       f5: "الإنجليزية والعربية والإندونيسية",
       f6: "المحتوى ملك فريق بيرث ويحرّره",
+      peopleLabel: "فريقنا",
+      teamHeading: "تعرّف على فريقنا في المملكة العربية السعودية",
+      teamBody:
+        "يجمع فريقنا المتفاني في المملكة العربية السعودية بين الخبرة المحلية والمعرفة القطاعية والتزام مشترك ببناء علاقات قوية وتقديم التميّز.",
+      teamPrev: "الصورة السابقة",
+      teamNext: "الصورة التالية",
+      teamViewFull: "عرض الصورة بملء الشاشة",
+      teamClose: "إغلاق العرض بملء الشاشة",
     },
     leadership: {
       quoteLabel: "من المدير العام",
@@ -590,6 +606,14 @@ export const dictionary = {
       f4: "Pengerjaan di Australia Barat dan Queensland",
       f5: "Bahasa Inggris, Arab, dan Indonesia",
       f6: "Konten dimiliki dan disunting tim Perth",
+      peopleLabel: "Tim kami",
+      teamHeading: "Kenali Tim Kami di Arab Saudi",
+      teamBody:
+        "Tim berdedikasi kami di Arab Saudi menyatukan keahlian lokal, pengetahuan industri, dan komitmen bersama untuk membangun hubungan yang kuat serta memberikan keunggulan.",
+      teamPrev: "Foto sebelumnya",
+      teamNext: "Foto berikutnya",
+      teamViewFull: "Lihat foto layar penuh",
+      teamClose: "Tutup tampilan layar penuh",
     },
     leadership: {
       quoteLabel: "Dari Direktur Utama",
