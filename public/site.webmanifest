@@ -1,0 +1,12 @@
+{
+  "name": "Jaguar Development",
+  "short_name": "Jaguar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#071633",
+  "theme_color": "#071633",
+  "lang": "en",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
