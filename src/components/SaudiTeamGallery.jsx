@@ -4,16 +4,16 @@ import { useLanguage } from "../context/LanguageContext"
 
 const TEAM_PHOTOS = [
   {
+    src: "/asset/about-us-page/Global%20AI%20Partnership%20Banner.png",
+    alt: "Jaguar Development partners with the Global AI Group banner for Australia and Saudi Arabia",
+  },
+  {
     src: "/asset/about-us-page/IMG-20260805-WA0115-800.webp",
     alt: "Jaguar Development Saudi Arabia team at a partnership event",
   },
   {
     src: "/asset/about-us-page/IMG-20260805-WA0012-800.webp",
     alt: "Saudi Arabia team gathering at a business dinner",
-  },
-  {
-    src: "/asset/about-us-page/IMG-20260805-WA0109-800.webp",
-    alt: "Team members with Australia and Saudi Arabia partnership banner",
   },
   {
     src: "/asset/about-us-page/IMG-20260805-WA0077-800.webp",
@@ -276,7 +276,7 @@ export function SaudiTeamGallery() {
           <button
             type="button"
             aria-label={t("about.teamClose")}
-            className="absolute end-4 top-4 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white transition hover:bg-white/20"
+            className="absolute end-4 top-4 z-10 grid h-11 w-11 place-items-center rounded-full bg-white/10 text-white transition hover:bg-white/20"
             onClick={() => setLightbox(null)}
           >
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true">
@@ -286,7 +286,7 @@ export function SaudiTeamGallery() {
           <button
             type="button"
             aria-label={t("about.teamPrev")}
-            className="absolute start-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-gold transition hover:bg-white/20 md:start-6"
+            className="absolute start-3 top-1/2 z-10 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-gold transition hover:bg-white/20 md:start-6"
             onClick={(event) => {
               event.stopPropagation()
               setLightbox((current) => mod(current - 1, count))
@@ -307,7 +307,7 @@ export function SaudiTeamGallery() {
           <button
             type="button"
             aria-label={t("about.teamNext")}
-            className="absolute end-3 top-1/2 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-gold transition hover:bg-white/20 md:end-6"
+            className="absolute end-3 top-1/2 z-10 grid h-11 w-11 -translate-y-1/2 place-items-center rounded-full bg-white/10 text-gold transition hover:bg-white/20 md:end-6"
             onClick={(event) => {
               event.stopPropagation()
               setLightbox((current) => mod(current + 1, count))
