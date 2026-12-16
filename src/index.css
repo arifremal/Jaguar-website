@@ -148,6 +148,10 @@ img {
   animation: rule-grow 0.55s ease both;
 }
 
+.leader-photo {
+  aspect-ratio: 4 / 5;
+}
+
 .media-frame {
   overflow: hidden;
 }

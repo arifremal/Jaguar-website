@@ -1,4 +1,5 @@
 import { Seo } from "../components/Seo"
+import { LeadershipTeam } from "../components/LeadershipTeam"
 import { SaudiTeamGallery } from "../components/SaudiTeamGallery"
 import { PageHero, Wrap } from "../components/ui"
 import { useLanguage } from "../context/LanguageContext"
@@ -239,6 +240,7 @@ export function About() {
           </ul>
         </aside>
       </Wrap>
+      <LeadershipTeam />
       <SaudiTeamGallery />
     </>
   )
